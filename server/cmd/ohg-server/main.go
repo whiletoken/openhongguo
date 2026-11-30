@@ -110,6 +110,8 @@ func main() {
 		APIOrigin:          os.Getenv("OHG_API_ORIGIN"),
 		RegisterOrigin:     os.Getenv("OHG_REGISTER_ORIGIN"),
 		DistributionOrigin: os.Getenv("OHG_DISTRIBUTION_ORIGIN"),
+		SignerURL:          os.Getenv("OHG_SIGNER_URL"),
+		SignerToken:        os.Getenv("OHG_SIGNER_TOKEN"),
 		RetryAttempts:      3,
 	})
 	if err != nil {
